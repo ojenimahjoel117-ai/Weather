@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Application</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="weather-app">
+      <section class="weather-card" aria-labelledby="weather-card-title">
+        <div class="weather-card__header">
+          <h1 id="weather-card-title" class="weather-card__title">Weather Application</h1>
+          <p class="weather-card__subtitle">Search any city for a snapshot of today&apos;s local conditions.</p>
+        </div>
+
+        <form class="weather-form" onsubmit="return false;" aria-label="Weather search form">
+          <div class="weather-form__group">
+            <label for="city-input-field">City name</label>
+            <input
+              id="city-input-field"
+              type="text"
+              placeholder="Enter city name"
+              autocomplete="off"
+            />
+          </div>
+
+          <button id="search-weather-btn" type="button">Search Weather</button>
+        </form>
+
+        <div class="weather-output" aria-live="polite">
+          <div class="weather-output__row">
+            <label>Location</label>
+            <p class="weather-location">Awaiting your request...</p>
+          </div>
+          <div class="weather-output__row">
+            <label>Temperature</label>
+            <p class="weather-temperature">--</p>
+          </div>
+          <div class="weather-output__row">
+            <label>Condition</label>
+            <p class="weather-condition">Enter a city and press search.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
